@@ -1,6 +1,6 @@
 cask "krozties" do
-  version "0.17.0"
-  sha256 "12b83d0e9794ec8b930105a3bf568e2577780bd3b9e07fd7cf767c35bd715e38"
+  version "0.18.0"
+  sha256 "4e91815382d4704a1fb136a3186d75dde47b3d7a7727bef77c2f8ba45f4ce9c2"
 
   url "https://github.com/Pasouvenla/krozties/releases/download/v#{version}/Krozties_#{version}_universal.dmg"
   name "Krozties"
